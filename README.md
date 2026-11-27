@@ -105,3 +105,7 @@ To stop publishing without deleting the app, remove files from
 GitHub Pages has been disabled. The GitHub repository is kept for source
 management; the old `bonjinnorenka.github.io/colab-controller-site/` URL is
 not redirected.
+
+## 終了方針 (2026-11-27)
+
+本サイトは sugakura 上の配信を終了しました。ソースは参照用に保持します。
